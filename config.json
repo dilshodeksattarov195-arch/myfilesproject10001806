@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "tokenspdate",
+        "uuid": 7283598,
+        "checksum": "kmeu5b"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
